@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vertex Builders — Premium residential, commercial, and infrastructure construction. Excellence, innovation, and quality in every project.">
+  <meta name="keywords" content="construction, residential, commercial, luxury villas, interior design, renovation, project management">
+  <meta name="author" content="Vertex Builders">
+  <title>Vertex Builders — Building Excellence. Creating the Future.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="theme-color" content="#FFD700">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>V</text></svg>">
+</head>
+<body>
+<div class="page-wrapper">
+
+  <!-- ======================== LOADER ======================== -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__bar"></div>
+      <span class="loader__text">VERTEX</span>
+    </div>
+  </div>
+
+  <!-- ======================== TOP BAR ======================== -->
+  <div id="topbar" class="topbar">
+    <div class="topbar__content">
+      <span>Building Excellence Since 2009</span>
+      <span class="topbar__divider"></span>
+      <span>15+ Years of Trust</span>
+      <span class="topbar__divider"></span>
+      <span>Residential & Commercial Construction Experts</span>
+      <span class="topbar__divider"></span>
+      <span>Quality Building Solutions Across India</span>
+    </div>
+  </div>
+
+  <!-- ======================== NAVBAR ======================== -->
+  <header id="navbar" class="navbar" role="banner">
+    <div class="navbar__container">
+      <a href="#" class="navbar__logo" aria-label="Vertex Builders Home">
+        <span class="navbar__logo-icon">V</span>
+        <span class="navbar__logo-text">VERTEX<span class="navbar__logo-accent">BUILDERS</span></span>
+      </a>
+
+      <nav class="navbar__nav" id="navMenu" role="navigation" aria-label="Main navigation">
+        <ul class="navbar__links">
+          <li>
+            <a href="#hero" class="navbar__link active">
+              <span class="navbar__link-text">Home</span>
+              <span class="navbar__link-text--hover">Home</span>
+            </a>
+          </li>
+          <li>
+            <a href="#services" class="navbar__link">
+              <span class="navbar__link-text">Services</span>
+              <span class="navbar__link-text--hover">Services</span>
+            </a>
+          </li>
+          <li>
+            <a href="#projects" class="navbar__link">
+              <span class="navbar__link-text">Projects</span>
+              <span class="navbar__link-text--hover">Projects</span>
+            </a>
+          </li>
+          <li>
+            <a href="#about" class="navbar__link">
+              <span class="navbar__link-text">About Us</span>
+              <span class="navbar__link-text--hover">About Us</span>
+            </a>
+          </li>
+          <li>
+            <a href="#process" class="navbar__link">
+              <span class="navbar__link-text">Process</span>
+              <span class="navbar__link-text--hover">Process</span>
+            </a>
+          </li>
+          <li>
+            <a href="#testimonials" class="navbar__link">
+              <span class="navbar__link-text">Testimonials</span>
+              <span class="navbar__link-text--hover">Testimonials</span>
+            </a>
+          </li>
+        </ul>
+        <a href="#contact" class="navbar__cta">Get a Quote</a>
+      </nav>
+
+      <button class="navbar__hamburger" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="navbar__hamburger-line"></span>
+        <span class="navbar__hamburger-line"></span>
+        <span class="navbar__hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======================== HERO ======================== -->
+  <section id="hero" class="hero">
+    <div class="hero__container">
+      <h1 class="hero__title reveal">
+        <div class="hero__title-line">
+          <span class="hero__title-word">Building</span>
+        </div>
+        <div class="hero__title-line">
+          <span class="hero__title-word">Dreams</span>
+        </div>
+        <div class="hero__title-line">
+          <span class="hero__title-word">Delivering</span>
+          <div class="hero__title-image" id="heroImage">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&q=80&auto=format&fit=crop" alt="Modern construction project" width="400" height="267" decoding="async">
+          </div>
+          <span class="hero__title-word hero__title-accent">Excellence</span>
+        </div>
+      </h1>
+
+      <p class="hero__description reveal">
+        Vertex Builders is your trusted partner for all construction needs. With 15+ years of experience, we deliver exceptional residential, commercial, and renovation projects. From concept to completion, we ensure quality craftsmanship and timely delivery.
+      </p>
+
+      <div class="hero__actions reveal">
+        <a href="#services" class="btn btn--primary btn--lg">Explore Services</a>
+        <a href="#contact" class="btn btn--secondary btn--lg">Get Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== SERVICES SLIDER ======================== -->
+  <section id="services" class="services-slider">
+    <div class="services-slider__slides" id="servicesSlider">
+      <div class="services-slider__slide active">
+        <div class="services-slider__bg">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&q=80&auto=format&fit=crop" alt="Residential Construction" width="1920" height="1080" decoding="async">
+          <div class="services-slider__overlay"></div>
+        </div>
+        <div class="services-slider__content">
+          <span class="services-slider__category">Residential</span>
+          <h2 class="services-slider__title">Build Your Dream Home</h2>
+          <p class="services-slider__text">We specialize in custom residential projects, from independent houses to modern apartments, ensuring quality construction and timely delivery.</p>
+          <div class="services-slider__actions">
+            <a href="#contact" class="btn btn--white">Explore Residential</a>
+            <a href="#contact" class="btn btn--secondary btn--white-outline">Get Free Quote</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-slider__slide">
+        <div class="services-slider__bg">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&q=80&auto=format&fit=crop" alt="Commercial Construction" width="1920" height="1080" loading="lazy" decoding="async">
+          <div class="services-slider__overlay"></div>
+        </div>
+        <div class="services-slider__content">
+          <span class="services-slider__category">Commercial</span>
+          <h2 class="services-slider__title">Commercial Excellence</h2>
+          <p class="services-slider__text">From office buildings to retail spaces, we deliver commercial projects that combine functionality with stunning design aesthetics.</p>
+          <div class="services-slider__actions">
+            <a href="#contact" class="btn btn--white">Explore Commercial</a>
+            <a href="#contact" class="btn btn--secondary btn--white-outline">Get Free Quote</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-slider__slide">
+        <div class="services-slider__bg">
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1920&q=80&auto=format&fit=crop" alt="Luxury Villas" width="1920" height="1080" loading="lazy" decoding="async">
+          <div class="services-slider__overlay"></div>
+        </div>
+        <div class="services-slider__content">
+          <span class="services-slider__category">Luxury</span>
+          <h2 class="services-slider__title">Luxury Villa Construction</h2>
+          <p class="services-slider__text">Exclusive, bespoke villa constructions featuring premium materials, smart home integration, and world-class finishes.</p>
+          <div class="services-slider__actions">
+            <a href="#contact" class="btn btn--white">Explore Villas</a>
+            <a href="#contact" class="btn btn--secondary btn--white-outline">Get Free Quote</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-slider__slide">
+        <div class="services-slider__bg">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1920&q=80&auto=format&fit=crop" alt="Renovation" width="1920" height="1080" loading="lazy" decoding="async">
+          <div class="services-slider__overlay"></div>
+        </div>
+        <div class="services-slider__content">
+          <span class="services-slider__category">Renovation</span>
+          <h2 class="services-slider__title">Transform Your Space</h2>
+          <p class="services-slider__text">Transform existing structures with modern upgrades, structural reinforcement, and contemporary redesign solutions.</p>
+          <div class="services-slider__actions">
+            <a href="#contact" class="btn btn--white">Explore Renovation</a>
+            <a href="#contact" class="btn btn--secondary btn--white-outline">Get Free Quote</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="services-slider__titles">
+      <div class="services-slider__title-item active" data-slide="0">Residential</div>
+      <div class="services-slider__title-item" data-slide="1">Commercial</div>
+      <div class="services-slider__title-item" data-slide="2">Luxury</div>
+      <div class="services-slider__title-item" data-slide="3">Renovation</div>
+    </div>
+
+    <div class="services-slider__nav">
+      <button class="services-slider__nav-btn" id="sliderPrev" aria-label="Previous slide">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="services-slider__nav-btn" id="sliderNext" aria-label="Next slide">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ======================== ABOUT ======================== -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">About Us</span>
+        <h2 class="section__title">Crafting Spaces That<br><span class="text-accent">Inspire Generations</span></h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__text reveal">
+          <p class="about__lead">
+            Vertex Builders is a premier construction firm dedicated to transforming visionary concepts into architectural masterpieces. With over 15 years of industry expertise, we blend cutting-edge technology with timeless craftsmanship.
+          </p>
+          <p>
+            Our multidisciplinary team of architects, engineers, and project managers works collaboratively to deliver projects that exceed expectations — on time, within budget, and beyond standard.
+          </p>
+        </div>
+
+        <div class="about__cards reveal">
+          <div class="about__card">
+            <div class="about__card-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>Our Mission</h3>
+            <p>To deliver exceptional construction solutions that harmonize innovation, sustainability, and uncompromising quality — building spaces that elevate communities.</p>
+          </div>
+          <div class="about__card">
+            <div class="about__card-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 000 20 14.5 14.5 0 000-20"/><path d="M2 12h20"/></svg>
+            </div>
+            <h3>Our Vision</h3>
+            <p>To be the most trusted name in construction — recognized for setting new benchmarks in design, safety, and environmental responsibility across every project we undertake.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats reveal">
+        <div class="stats__item">
+          <span class="stats__number" data-target="15">0</span>
+          <span class="stats__suffix">+</span>
+          <span class="stats__label">Years Experience</span>
+        </div>
+        <div class="stats__item">
+          <span class="stats__number" data-target="500">0</span>
+          <span class="stats__suffix">+</span>
+          <span class="stats__label">Projects Completed</span>
+        </div>
+        <div class="stats__item">
+          <span class="stats__number" data-target="200">0</span>
+          <span class="stats__suffix">+</span>
+          <span class="stats__label">Happy Clients</span>
+        </div>
+        <div class="stats__item">
+          <span class="stats__number" data-target="50">0</span>
+          <span class="stats__suffix">+</span>
+          <span class="stats__label">Expert Engineers</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PROCESS CARDS ======================== -->
+  <section id="process" class="process section section--light">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">Our Process</span>
+        <h2 class="section__title">From Vision to<br><span class="text-accent">Reality</span></h2>
+      </div>
+
+      <div class="process-cards">
+        <div class="process-card reveal">
+          <div>
+            <div class="process-card__number">1</div>
+            <h3 class="process-card__title">Consultation</h3>
+          </div>
+          <span class="process-card__link">
+            Learn More
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.586 13L17.172 13L11.879 18.293L13.293 19.707L21 12L13.293 4.29303L11.879 5.70703L17.172 11L2.586 11L2.586 13Z"/></svg>
+          </span>
+          <div class="process-card__bg">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80&auto=format&fit=crop" alt="Consultation" width="800" height="600" loading="lazy" decoding="async">
+            <div class="process-card__bg-overlay"></div>
+          </div>
+        </div>
+
+        <div class="process-card reveal">
+          <div>
+            <div class="process-card__number">2</div>
+            <h3 class="process-card__title">Design & Planning</h3>
+          </div>
+          <span class="process-card__link">
+            Learn More
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.586 13L17.172 13L11.879 18.293L13.293 19.707L21 12L13.293 4.29303L11.879 5.70703L17.172 11L2.586 11L2.586 13Z"/></svg>
+          </span>
+          <div class="process-card__bg">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80&auto=format&fit=crop" alt="Design" width="800" height="600" loading="lazy" decoding="async">
+            <div class="process-card__bg-overlay"></div>
+          </div>
+        </div>
+
+        <div class="process-card reveal">
+          <div>
+            <div class="process-card__number">3</div>
+            <h3 class="process-card__title">Permitting</h3>
+          </div>
+          <span class="process-card__link">
+            Learn More
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.586 13L17.172 13L11.879 18.293L13.293 19.707L21 12L13.293 4.29303L11.879 5.70703L17.172 11L2.586 11L2.586 13Z"/></svg>
+          </span>
+          <div class="process-card__bg">
+            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80&auto=format&fit=crop" alt="Permitting" width="800" height="600" loading="lazy" decoding="async">
+            <div class="process-card__bg-overlay"></div>
+          </div>
+        </div>
+
+        <div class="process-card reveal">
+          <div>
+            <div class="process-card__number">4</div>
+            <h3 class="process-card__title">Construction & Handover</h3>
+          </div>
+          <span class="process-card__link">
+            Learn More
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.586 13L17.172 13L11.879 18.293L13.293 19.707L21 12L13.293 4.29303L11.879 5.70703L17.172 11L2.586 11L2.586 13Z"/></svg>
+          </span>
+          <div class="process-card__bg">
+            <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800&q=80&auto=format&fit=crop" alt="Construction" width="800" height="600" loading="lazy" decoding="async">
+            <div class="process-card__bg-overlay"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CTA BANNER ======================== -->
+  <a href="#contact" class="cta-banner reveal">
+    Start Your Construction Project Today →
+  </a>
+
+  <!-- ======================== WHY CHOOSE US ======================== -->
+  <section id="why-us" class="why-us section">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">Why Us</span>
+        <h2 class="section__title">Why Choose<br><span class="text-accent">Vertex Builders</span></h2>
+      </div>
+
+      <div class="why-us__content reveal">
+        <p class="why-us__text">
+          With over 15 years of experience, we've built a reputation for delivering exceptional construction projects. Our commitment to quality, transparency, and client satisfaction sets us apart in the industry.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View Our Projects</a>
+          <a href="#contact" class="btn btn--secondary">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="stats reveal">
+        <div class="stats__item">
+          <span class="stats__number" data-target="15">0</span>
+          <span class="stats__suffix">+</span>
+          <span class="stats__label">Years Experience</span>
+        </div>
+        <div class="stats__item">
+          <span class="stats__number" data-target="370">0</span>
+          <span class="stats__suffix">+</span>
+          <span class="stats__label">Completed Projects</span>
+        </div>
+        <div class="stats__item">
+          <span class="stats__number" data-target="100">0</span>
+          <span class="stats__suffix">+</span>
+          <span class="stats__label">Team Members</span>
+        </div>
+        <div class="stats__item">
+          <span class="stats__number" data-target="400">0</span>
+          <span class="stats__suffix">+</span>
+          <span class="stats__label">Happy Clients</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CLIENTS MARQUEE ======================== -->
+  <section class="clients-marquee">
+    <div class="marquee__row">
+      <span class="marquee__text">AVADI CORP</span>
+      <span class="marquee__text">SRM</span>
+      <span class="marquee__text">SHELL</span>
+      <span class="marquee__text">YOKOHAMA</span>
+      <span class="marquee__text">DLF</span>
+      <span class="marquee__text">GODREJ</span>
+      <span class="marquee__text">TATA</span>
+      <span class="marquee__text">ITC</span>
+      <!-- Duplicate for seamless loop -->
+      <span class="marquee__text">AVADI CORP</span>
+      <span class="marquee__text">SRM</span>
+      <span class="marquee__text">SHELL</span>
+      <span class="marquee__text">YOKOHAMA</span>
+      <span class="marquee__text">DLF</span>
+      <span class="marquee__text">GODREJ</span>
+      <span class="marquee__text">TATA</span>
+      <span class="marquee__text">ITC</span>
+    </div>
+    <div class="marquee__row">
+      <span class="marquee__text">INFOSYS</span>
+      <span class="marquee__text">WIPRO</span>
+      <span class="marquee__text">HCL</span>
+      <span class="marquee__text">MAHINDRA</span>
+      <span class="marquee__text">ADANI</span>
+      <span class="marquee__text">RELIANCE</span>
+      <!-- Duplicate for seamless loop -->
+      <span class="marquee__text">INFOSYS</span>
+      <span class="marquee__text">WIPRO</span>
+      <span class="marquee__text">HCL</span>
+      <span class="marquee__text">MAHINDRA</span>
+      <span class="marquee__text">ADANI</span>
+      <span class="marquee__text">RELIANCE</span>
+    </div>
+  </section>
+
+  <!-- ======================== PROJECTS ======================== -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <div class="projects__header reveal">
+        <span class="section__tag">Portfolio</span>
+        <h2 class="section__title">Featured<br><span class="text-accent">Projects</span></h2>
+      </div>
+
+      <div class="projects__grid">
+        <div class="project-card reveal" data-category="residential" data-year="2024" data-location="Manhattan, NY">
+          <div class="project-card__image">
+             <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80&auto=format&fit=crop" alt="Modern residential tower" loading="lazy" width="800" height="1000" decoding="async">
+          </div>
+          <div class="project-card__overlay">
+            <span class="project-card__category">Residential</span>
+            <h3 class="project-card__title">The Apex Residence</h3>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="commercial" data-year="2024" data-location="Brooklyn, NY">
+          <div class="project-card__image">
+             <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80&auto=format&fit=crop" alt="Modern commercial complex" loading="lazy" width="800" height="1000" decoding="async">
+          </div>
+          <div class="project-card__overlay">
+            <span class="project-card__category">Commercial</span>
+            <h3 class="project-card__title">Meridian Tower</h3>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="luxury" data-year="2023" data-location="The Hamptons">
+          <div class="project-card__image">
+             <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80&auto=format&fit=crop" alt="Luxury villa" loading="lazy" width="800" height="1000" decoding="async">
+          </div>
+          <div class="project-card__overlay">
+            <span class="project-card__category">Luxury Villa</span>
+            <h3 class="project-card__title">Coastal Estate</h3>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="renovation" data-year="2024" data-location="SoHo, NY">
+          <div class="project-card__image">
+             <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80&auto=format&fit=crop" alt="Renovated loft" loading="lazy" width="800" height="1000" decoding="async">
+          </div>
+          <div class="project-card__overlay">
+            <span class="project-card__category">Renovation</span>
+            <h3 class="project-card__title">SoHo Loft Revival</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project Detail Modal -->
+    <div id="projectModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="modal__backdrop" tabindex="-1"></div>
+      <div class="modal__content">
+        <button class="modal__close" aria-label="Close project details">&times;</button>
+        <div class="modal__gallery">
+          <img id="modalImage" src="" alt="" loading="lazy">
+        </div>
+        <div class="modal__info">
+          <span class="modal__category" id="modalCategory"></span>
+          <h3 class="modal__title" id="modalTitle"></h3>
+          <p class="modal__meta" id="modalMeta"></p>
+          <p class="modal__description">This project exemplifies our commitment to exceptional craftsmanship and innovative design. Every detail was carefully considered to deliver a space that is both functional and aesthetically striking.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CTA SECTION ======================== -->
+  <section class="cta-section">
+    <div class="cta-section__bg">
+      <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1920&q=80&auto=format&fit=crop" alt="" loading="lazy" aria-hidden="true" width="1920" height="800" decoding="async">
+      <div class="cta-section__overlay"></div>
+    </div>
+    <div class="cta-section__content reveal">
+      <h2 class="cta-section__title">Let's Build Something<br><span class="text-accent">Extraordinary Together</span></h2>
+      <p class="cta-section__text">Ready to start your next project? We'd love to hear your vision and bring it to life with our expertise.</p>
+      <a href="#contact" class="btn btn--yellow btn--lg">Get Free Consultation</a>
+    </div>
+  </section>
+
+  <!-- ======================== TESTIMONIALS ======================== -->
+  <section id="testimonials" class="testimonials section">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">Testimonials</span>
+        <h2 class="section__title">What Our Clients<br><span class="text-accent">Say About Us</span></h2>
+      </div>
+
+      <div class="testimonials__grid">
+        <div class="testimonial reveal">
+          <div class="testimonial__header">
+            <div class="testimonial__author">
+              <span class="testimonial__name">James Richardson</span>
+              <span class="testimonial__role">Residential Client — Manhattan Tower</span>
+            </div>
+          </div>
+          <blockquote class="testimonial__quote">
+            "Vertex Builders transformed our vision into a stunning reality. Their attention to detail and professionalism throughout the entire process was remarkable. The quality of construction exceeded our expectations."
+          </blockquote>
+          <a href="#" class="testimonial__read-more">
+            Read more
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.586 13L17.172 13L11.879 18.293L13.293 19.707L21 12L13.293 4.29303L11.879 5.70703L17.172 11L2.586 11L2.586 13Z"/></svg>
+          </a>
+        </div>
+
+        <div class="testimonial reveal">
+          <div class="testimonial__header">
+            <div class="testimonial__author">
+              <span class="testimonial__name">Sarah Mitchell</span>
+              <span class="testimonial__role">CEO — Meridian Group</span>
+            </div>
+          </div>
+          <blockquote class="testimonial__quote">
+            "Working with Vertex on our commercial headquarters was an exceptional experience. They delivered on time, within budget, and the final result truly represents our brand's identity and values."
+          </blockquote>
+          <a href="#" class="testimonial__read-more">
+            Read more
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.586 13L17.172 13L11.879 18.293L13.293 19.707L21 12L13.293 4.29303L11.879 5.70703L17.172 11L2.586 11L2.586 13Z"/></svg>
+          </a>
+        </div>
+
+        <div class="testimonial reveal">
+          <div class="testimonial__header">
+            <div class="testimonial__author">
+              <span class="testimonial__name">David Chen</span>
+              <span class="testimonial__role">Property Owner — SoHo Loft Revival</span>
+            </div>
+          </div>
+          <blockquote class="testimonial__quote">
+            "The renovation of our heritage property required a sensitive and skilled approach. Vertex Builders handled it with incredible expertise, preserving character while introducing modern comforts seamlessly."
+          </blockquote>
+          <a href="#" class="testimonial__read-more">
+            Read more
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.586 13L17.172 13L11.879 18.293L13.293 19.707L21 12L13.293 4.29303L11.879 5.70703L17.172 11L2.586 11L2.586 13Z"/></svg>
+          </a>
+        </div>
+
+        <div class="testimonial reveal">
+          <div class="testimonial__header">
+            <div class="testimonial__author">
+              <span class="testimonial__name">Emily Torres</span>
+              <span class="testimonial__role">Residential Client — Coastal Estate</span>
+            </div>
+          </div>
+          <blockquote class="testimonial__quote">
+            "From initial consultation to final handover, the entire journey was smooth and transparent. Vertex kept us informed at every stage and delivered a villa that our family will cherish for generations."
+          </blockquote>
+          <a href="#" class="testimonial__read-more">
+            Read more
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.586 13L17.172 13L11.879 18.293L13.293 19.707L21 12L13.293 4.29303L11.879 5.70703L17.172 11L2.586 11L2.586 13Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CONTACT ======================== -->
+  <section id="contact" class="contact section section--light">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">Get In Touch</span>
+        <h2 class="section__title">Start Your<br><span class="text-accent">Project Today</span></h2>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__form-wrap reveal">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="contact-form__row">
+              <div class="contact-form__group">
+                <label for="contactName" class="contact-form__label">Full Name <span class="required">*</span></label>
+                <input type="text" id="contactName" name="name" class="contact-form__input" required autocomplete="name" placeholder="John Doe">
+                <span class="contact-form__error" aria-live="polite"></span>
+              </div>
+              <div class="contact-form__group">
+                <label for="contactEmail" class="contact-form__label">Email <span class="required">*</span></label>
+                <input type="email" id="contactEmail" name="email" class="contact-form__input" required autocomplete="email" placeholder="john@example.com">
+                <span class="contact-form__error" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="contact-form__row">
+              <div class="contact-form__group">
+                <label for="contactPhone" class="contact-form__label">Phone</label>
+                <input type="tel" id="contactPhone" name="phone" class="contact-form__input" autocomplete="tel" placeholder="+1 (555) 000-0000">
+                <span class="contact-form__error" aria-live="polite"></span>
+              </div>
+              <div class="contact-form__group">
+                <label for="contactService" class="contact-form__label">Service Needed <span class="required">*</span></label>
+                <select id="contactService" name="service" class="contact-form__input contact-form__select" required>
+                  <option value="" disabled selected>Select a service</option>
+                  <option value="residential">Residential Construction</option>
+                  <option value="commercial">Commercial Buildings</option>
+                  <option value="luxury">Luxury Villas</option>
+                  <option value="interior">Interior Design</option>
+                  <option value="renovation">Renovation</option>
+                  <option value="management">Project Management</option>
+                </select>
+                <span class="contact-form__error" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="contact-form__group">
+              <label for="contactMessage" class="contact-form__label">Message <span class="required">*</span></label>
+              <textarea id="contactMessage" name="message" class="contact-form__input contact-form__textarea" required rows="5" placeholder="Tell us about your project..."></textarea>
+              <span class="contact-form__error" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn btn--yellow btn--full">
+              <span class="btn__text">Send Message</span>
+              <span class="btn__loading" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10" stroke-dasharray="31.42" stroke-dashoffset="10" /></svg>
+              </span>
+            </button>
+            <div id="formSuccess" class="contact-form__success" aria-live="polite" hidden>
+              Thank you! Your message has been sent. We'll get back to you within 24 hours.
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact__info reveal">
+          <div class="contact-info">
+            <div class="contact-info__item">
+              <div class="contact-info__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h4>Office Address</h4>
+                <p>350 Fifth Avenue, Suite 4200<br>New York, NY 10118</p>
+              </div>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <h4>Email</h4>
+                <p>info@vertexbuilders.com<br>projects@vertexbuilders.com</p>
+              </div>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <h4>Phone</h4>
+                <p>+1 (212) 555-0147<br>+1 (212) 555-0198</p>
+              </div>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <h4>Business Hours</h4>
+                <p>Mon – Fri: 8:00 AM – 6:00 PM<br>Sat: 9:00 AM – 1:00 PM</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER CTA ======================== -->
+  <a href="#contact" class="footer-cta reveal">
+    Start Your Construction Project Today →
+  </a>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="navbar__logo" aria-label="Vertex Builders Home">
+            <span class="navbar__logo-icon">V</span>
+            <span class="navbar__logo-text">VERTEX<span class="navbar__logo-accent">BUILDERS</span></span>
+          </a>
+          <p class="footer__desc">Building excellence through innovation, precision, and unwavering commitment to quality. Your vision, our craftsmanship.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook" class="footer__social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="footer__social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="footer__social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube" class="footer__social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__links">
+          <h4 class="footer__heading">Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#process">Our Process</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__links">
+          <h4 class="footer__heading">Services</h4>
+          <ul>
+            <li><a href="#services">Residential</a></li>
+            <li><a href="#services">Commercial</a></li>
+            <li><a href="#services">Luxury Villas</a></li>
+            <li><a href="#services">Interior Design</a></li>
+            <li><a href="#services">Renovation</a></li>
+            <li><a href="#services">Project Management</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__newsletter">
+          <h4 class="footer__heading">Newsletter</h4>
+          <p>Stay updated with our latest projects and industry insights.</p>
+          <form id="newsletterForm" class="newsletter-form" novalidate>
+            <div class="newsletter-form__wrap">
+              <input type="email" id="newsletterEmail" class="newsletter-form__input" placeholder="Your email address" required aria-label="Email for newsletter">
+              <button type="submit" class="newsletter-form__btn" aria-label="Subscribe to newsletter">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </div>
+            <span class="newsletter-form__error" aria-live="polite"></span>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Vertex Builders. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================== BACK TO TOP ======================== -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+</div><!-- .page-wrapper -->
+  <script src="js/script.js" defer></script>
+</body>
+</html>
